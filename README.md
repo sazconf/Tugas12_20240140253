@@ -53,5 +53,5 @@ Features used in this project:
 
 ## Author
 
-Name: YOUR_NAME  
-NIM: YOUR_NIM
+Name: Md Sazzad Hossain Sohag  
+NIM: 20240140253
