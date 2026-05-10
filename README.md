@@ -13,13 +13,14 @@ Features used in this project:
 
 ## Screenshot Result
 
-![Screenshot](screenshot.png)
+<img width="1919" height="966" alt="image" src="https://github.com/user-attachments/assets/14218564-67a3-475a-bc02-4901d716e192" />
+
 
 ---
 
 ## GitHub Pages
 
-https://username.github.io/Tugas12_NIM/
+[https://username.github.io/Tugas12_NIM/](https://sazconf.github.io/tugas12_20240140253/)
 
 ---
 
