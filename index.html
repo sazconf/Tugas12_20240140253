@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum DOM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>JavaScript HTML DOM</h1>
+
+        <div class="form-box">
+
+            <label>Pilih Jurusan</label>
+            <select id="jurusan">
+                <option value="">-- Pilih Jurusan --</option>
+                <option value="Teknik Informatika">Teknik Informatika</option>
+                <option value="Sistem Informasi">Sistem Informasi</option>
+                <option value="Teknik Komputer">Teknik Komputer</option>
+            </select>
+
+            <label>Pilih Tanggal</label>
+            <input type="date" id="tanggal">
+
+            <button onclick="tampilkanData()">
+                Tampilkan Data
+            </button>
+
+        </div>
+
+        <div class="result-box">
+            <h2>Hasil Output</h2>
+
+            <p id="hasilJurusan">
+                Jurusan: -
+            </p>
+
+            <p id="hasilTanggal">
+                Tanggal: -
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
